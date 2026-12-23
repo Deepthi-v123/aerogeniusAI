@@ -1,0 +1,10 @@
+{
+  "name": "AeroGenius AI",
+  "description": "An AI-powered airline booking platform featuring AI-generated backgrounds, a multilingual chatbot, and a real-time voice assistant for a seamless travel planning experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
