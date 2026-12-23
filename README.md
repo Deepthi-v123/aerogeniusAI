@@ -1,10 +1,17 @@
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="dashboard.png" />
 </div>
-About Aerolines is the full-stack airline booking app that handles route browsing, cabin-tier fare and seat tracking, and passenger reservation flows. In the codebase, the UI, service layer, shared types, and server entry point (App.tsx, services/, types.ts, server.ts) are split up so booking logic stays separate from presentation and environment config.   FeaturesFlight Search & Catalog: Browse scheduled routes and flight codes across carriers.Multi-Cabin Fares & Seat Tracking: Compare ECONOMY, BUSINESS, and FIRST fare tiers with live seat capacity and availability checks.Booking Management: Create and track passenger reservations (CONFIRMED / CANCELLED) linked to specific flights, fare pools, and language preferences.Relational Data Integrity: Enforces foreign keys, cascading deletes, uniqueness rules, and check constraints at the database layer..   
+## Aerogenius AI
 
-#run locally
-1. Install dependencies:
-   `npm install`
-3. Run the app:
-   `npm run dev`
+An airline booking web app built with React, TypeScript and Vite, with a small server (server.ts) for Gemini API calls. Built with the help of Gemini AI Studio.
+
+## Features
+- Flight search
+- Economy, Business and First class fares
+- Booking management
+- AI chat and voice assistant
+
+## Run locally
+1. npm install
+2. Add GEMINI_API_KEY to a .env.local file
+3. npm run dev
